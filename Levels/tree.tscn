@@ -1,0 +1,48 @@
+[gd_scene load_steps=8 format=3 uid="uid://c7vnw7qt04ob6"]
+
+[ext_resource type="Script" uid="uid://do6lkxsub0s8c" path="res://Levels/tree.gd" id="1_547tj"]
+[ext_resource type="Texture2D" uid="uid://cnx6unv5uq7ci" path="res://Cute_Fantasy/Trees/Big_Oak_Tree.png" id="1_g1eax"]
+[ext_resource type="Shader" uid="uid://deb7uri28tg1l" path="res://Shaders/flash.gdshader" id="2_1av2u"]
+[ext_resource type="Resource" uid="uid://vlb5jkxe0fpy" path="res://Items/Craftable/wood.tres" id="2_h4xoh"]
+[ext_resource type="Resource" uid="uid://drfja4gspgk8i" path="res://Items/Consumable/apple.tres" id="3_pg1oy"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h4xoh"]
+resource_local_to_scene = true
+shader = ExtResource("2_1av2u")
+shader_parameter/progress = 0.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_547tj"]
+size = Vector2(12, 15)
+
+[node name="Tree" type="StaticBody2D" groups=["Trees"]]
+script = ExtResource("1_547tj")
+wood = ExtResource("2_h4xoh")
+apple = ExtResource("3_pg1oy")
+
+[node name="Stump" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("1_g1eax")
+hframes = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_h4xoh")
+texture = ExtResource("1_g1eax")
+hframes = 3
+frame = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 15.5)
+shape = SubResource("RectangleShape2D_547tj")
+
+[node name="ApplePositions" type="Node2D" parent="."]
+
+[node name="Marker2D" type="Marker2D" parent="ApplePositions"]
+position = Vector2(-9, -2)
+
+[node name="Marker2D2" type="Marker2D" parent="ApplePositions"]
+position = Vector2(10, -11)
+
+[node name="Marker2D3" type="Marker2D" parent="ApplePositions"]
+position = Vector2(-8, -19)
+
+[node name="Apples" type="Node2D" parent="."]

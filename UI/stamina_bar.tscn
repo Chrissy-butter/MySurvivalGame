@@ -1,0 +1,46 @@
+[gd_scene load_steps=5 format=3 uid="uid://cr5k3yvo62eyj"]
+
+[ext_resource type="Script" uid="uid://drh6bcon4ew3n" path="res://UI/stamina_bar.gd" id="1_lykwq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7v5gs"]
+bg_color = Color(0.259294, 0.259294, 0.259294, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8sa4y"]
+bg_color = Color(0.24427, 0.39, 0.2418, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3nb2p"]
+bg_color = Color(0.350878, 0.688583, 0.387804, 1)
+
+[node name="StaminaBar" type="Panel"]
+offset_left = 18.0
+offset_top = 12.0
+offset_right = 108.0
+offset_bottom = 24.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_7v5gs")
+script = ExtResource("1_lykwq")
+
+[node name="BG" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_8sa4y")
+
+[node name="Fill" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3nb2p")

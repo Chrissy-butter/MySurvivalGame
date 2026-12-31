@@ -1,0 +1,71 @@
+[gd_scene load_steps=11 format=3 uid="uid://bp4ld6ltcfutp"]
+
+[ext_resource type="Script" uid="uid://co35wuryqjump" path="res://UI/fish_game.gd" id="1_ixvni"]
+[ext_resource type="Texture2D" uid="uid://gvorax8i4dhs" path="res://UI/frame.png" id="1_j1vgv"]
+[ext_resource type="Texture2D" uid="uid://d502pr7r6unp" path="res://Cute_Fantasy/Icons/No Outline/Food_Icons_NO_Outline.png" id="2_mt8bs"]
+[ext_resource type="Script" uid="uid://cbdwueb1nldvn" path="res://Items/item_data.gd" id="2_w336h"]
+[ext_resource type="Resource" uid="uid://50yyn1mb18ob" path="res://Items/Consumable/blue_fish.tres" id="3_6osfq"]
+[ext_resource type="Resource" uid="uid://c3d5qr17yde07" path="res://Items/Consumable/Tuna.tres" id="4_223si"]
+[ext_resource type="Resource" uid="uid://clrtqrgahqb2g" path="res://Items/Consumable/sludge_fish.tres" id="5_oa1xi"]
+
+[sub_resource type="Gradient" id="Gradient_j1vgv"]
+offsets = PackedFloat32Array(0, 0.508403, 1)
+colors = PackedColorArray(0.192157, 0.392157, 0.345098, 1, 0, 0.980392, 0, 1, 0.192157, 0.392157, 0.345098, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_mt8bs"]
+gradient = SubResource("Gradient_j1vgv")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ixvni"]
+atlas = ExtResource("2_mt8bs")
+region = Rect2(2, 33, 13, 14)
+
+[node name="FishGame" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_ixvni")
+possible_fish = Array[ExtResource("2_w336h")]([ExtResource("3_6osfq"), ExtResource("4_223si"), ExtResource("5_oa1xi")])
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture1D_mt8bs")
+expand_mode = 2
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_j1vgv")
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+
+[node name="FishRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_ixvni")
+stretch_mode = 2

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://cc2g6333snm60"]
+
+[ext_resource type="Script" uid="uid://2eeltxi5wfd0" path="res://Items/world_item.gd" id="1_6smni"]
+[ext_resource type="Texture2D" uid="uid://bukuw6w3je7fw" path="res://Cute_Fantasy/Icons/No Outline/apple.png" id="1_rgkup"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6smni"]
+radius = 4.0
+
+[node name="WorldItem" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_6smni")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_rgkup")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_6smni")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

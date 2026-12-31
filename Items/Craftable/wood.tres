@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=4 format=3 uid="uid://vlb5jkxe0fpy"]
+
+[ext_resource type="Script" uid="uid://cbdwueb1nldvn" path="res://Items/item_data.gd" id="1_j0mcd"]
+[ext_resource type="Texture2D" uid="uid://dyttxqi0kdwwh" path="res://Cute_Fantasy/Icons/No Outline/Resources_Icons_NO_Outline.png" id="1_k7hdr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vl3cf"]
+atlas = ExtResource("1_k7hdr")
+region = Rect2(1, 65, 14, 14)
+
+[resource]
+script = ExtResource("1_j0mcd")
+display_name = "Wood"
+description = "Drops from trees, used in crafting"
+max_stack_size = 99
+icon = SubResource("AtlasTexture_vl3cf")
+metadata/_custom_type_script = "uid://cbdwueb1nldvn"

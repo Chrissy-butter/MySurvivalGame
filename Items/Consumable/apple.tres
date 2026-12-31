@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ConsumableItemData" load_steps=3 format=3 uid="uid://drfja4gspgk8i"]
+
+[ext_resource type="Texture2D" uid="uid://bukuw6w3je7fw" path="res://Cute_Fantasy/Icons/No Outline/apple.png" id="1_1ix5o"]
+[ext_resource type="Script" uid="uid://cgkorusur203i" path="res://Items/consumable_item_data.gd" id="1_g6mks"]
+
+[resource]
+script = ExtResource("1_g6mks")
+health_gain = 0
+stamina_gain = 4
+display_name = "Apple"
+description = "Keeps the doctor away. (can be used in cooking)"
+max_stack_size = 99
+icon = ExtResource("1_1ix5o")
+metadata/_custom_type_script = "uid://cgkorusur203i"

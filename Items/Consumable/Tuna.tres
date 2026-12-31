@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FishData" load_steps=4 format=3 uid="uid://c3d5qr17yde07"]
+
+[ext_resource type="Texture2D" uid="uid://d502pr7r6unp" path="res://Cute_Fantasy/Icons/No Outline/Food_Icons_NO_Outline.png" id="1_okvcn"]
+[ext_resource type="Script" uid="uid://cxy42tcf6ocs" path="res://Items/fish_data.gd" id="2_5nx74"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3dbw4"]
+atlas = ExtResource("1_okvcn")
+region = Rect2(2, 33, 13, 14)
+
+[resource]
+script = ExtResource("2_5nx74")
+health_gain = 0
+stamina_gain = 5
+fish_speed = 1.5
+catch_window = 40.0
+probability_weight = 60.0
+display_name = "Tuna"
+description = "Big. Blue. Consumable."
+max_stack_size = 10
+icon = SubResource("AtlasTexture_3dbw4")
+metadata/_custom_type_script = "uid://cxy42tcf6ocs"

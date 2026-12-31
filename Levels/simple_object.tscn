@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://ow0juql51ngh"]
+
+[ext_resource type="Script" uid="uid://b4el16k8oww35" path="res://simple_object.gd" id="1_lsqe8"]
+[ext_resource type="Texture2D" uid="uid://b0i2k6b88atd8" path="res://Cute_Fantasy/Outdoor decoration/Decornowater.png" id="2_lsqe8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lsqe8"]
+
+[node name="SimpleObject" type="StaticBody2D"]
+script = ExtResource("1_lsqe8")
+
+[node name="Decornowater" type="Sprite2D" parent="."]
+texture = ExtResource("2_lsqe8")
+hframes = 9
+vframes = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_lsqe8")

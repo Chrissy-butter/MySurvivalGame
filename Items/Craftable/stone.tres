@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CraftingItemData" load_steps=4 format=3 uid="uid://bajsdp75mkrd2"]
+
+[ext_resource type="Texture2D" uid="uid://dyttxqi0kdwwh" path="res://Cute_Fantasy/Icons/No Outline/Resources_Icons_NO_Outline.png" id="1_bw2a2"]
+[ext_resource type="Script" uid="uid://b6mqfn1wtdc06" path="res://Items/crafting_item_data.gd" id="2_hnoku"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pr5q8"]
+atlas = ExtResource("1_bw2a2")
+region = Rect2(1, 81, 14, 14)
+
+[resource]
+script = ExtResource("2_hnoku")
+display_name = "Stone"
+description = "Dropped from rocks, used in crafting."
+max_stack_size = 99
+icon = SubResource("AtlasTexture_pr5q8")
+metadata/_custom_type_script = "uid://b6mqfn1wtdc06"
